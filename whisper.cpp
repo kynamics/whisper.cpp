@@ -4308,7 +4308,7 @@ struct whisper_full_params * whisper_full_default_params_by_ref(enum whisper_sam
     return result;
 }
 
-struct whisper_full_params whisper_full_default_params(enum whisper_sampling_strategy strategy) {
+struct whisper_full_params  whisper_full_default_params(enum whisper_sampling_strategy strategy) {
     struct whisper_full_params result = {
         /*.strategy          =*/ strategy,
 

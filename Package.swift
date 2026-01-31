@@ -14,12 +14,14 @@ let package = Package(
         .library(name: "whisper", targets: ["whisper"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/ggerganov/ggml.git", .branch("master"))
+        .package(url: "https://github.com/kynamics/talkbox-ggml.git", .branch("stableone"))
     ],
     targets: [
         .target(
             name: "whisper",
-            dependencies: ["ggml"],
+            dependencies: [
+                .product(name:"ggml", package:"talkbox-ggml"),
+            ],
             path: ".",
             exclude: [
                "bindings",
